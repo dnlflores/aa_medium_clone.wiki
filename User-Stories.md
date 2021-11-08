@@ -48,3 +48,5 @@
   * When I'm on the `/shorts/:id` page:
     * I can view the content of the short as well as associated comments and likes.
       * So I can see other readers thoughts and opinions and be able to share my own thoughts and opinions on shorts
+## Updating Shorts
+* As
