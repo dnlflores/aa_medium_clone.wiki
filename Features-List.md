@@ -18,8 +18,8 @@
 * All users can view recent comments on shorts
 
 ## 5. Likes
-* Only logged in users can like/unlike other shorts and comments
-* All users can see how many likes are on a short or comment
+* Only logged in users can like/unlike other shorts
+* All users can see how many likes are on a short
 
 ## 6. Follows and Feed
 * Only logged in users can follow other users
