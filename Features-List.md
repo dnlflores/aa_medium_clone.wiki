@@ -28,12 +28,22 @@
 * All users can see the amount of followers a user has
 * Feed shows most likes in categories
 
-### 7. Topic and Categories (BONUS)
+## 7. Production README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
+
+### 8. Topic and Categories (BONUS)
 * All users can search for and see all different topics/categories
 * Users can create topics and categories
 * Bare minimum categories are fiction and non-fiction
 
-### 8. Bookmarks (BONUS)
+### 9. Bookmarks (BONUS)
 * Logged in users can bookmark(save) different shorts
 * Logged in users can remove bookmarks(saves) 
 
