@@ -30,3 +30,12 @@
    * While on any page of the site:
       * I can log out of my account and be redirected to a page displaying recent shorts.
         * So that I can easily log out to keep my information secure.
+
+# Shorts
+## Creating Shorts
+* As a logged in user I want to be able to post new Shorts.
+  * When I am on the `/shorts/post` page:
+    * I can write and post a new short
+      * So I can tell my friends a cool short story
+    * I can choose a category/topic that my short is apart of
+      * So I can tell people stories with similar interests
