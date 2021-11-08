@@ -39,3 +39,12 @@
       * So I can tell my friends a cool short story
     * I can choose a category/topic that my short is apart of
       * So I can tell people stories with similar interests
+## Viewing Shorts
+* As a logged in or logged out user, I want to be able to view a selection of recent shorts
+  * When I'm on the `/shorts` page: 
+    * I can view 15 most recently posted shorts
+      * So I can read and interact with the thoughts and viewpoints of other readers that have similar interests
+* As a logged in or logged out user, I want to be able to view a specific shorts and its associated comments and likes. 
+  * When I'm on the `/shorts/:id` page:
+    * I can view the content of the short as well as associated comments and likes.
+      * So I can see other readers thoughts and opinions and be able to share my own thoughts and opinions on shorts
