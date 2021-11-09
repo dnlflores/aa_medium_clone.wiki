@@ -49,4 +49,12 @@
     * I can view the content of the short as well as associated comments and likes.
       * So I can see other readers thoughts and opinions and be able to share my own thoughts and opinions on shorts
 ## Updating Shorts
-* As
+* As a logged in user, I want to be able to edit my previously posted shorts.
+  * When I'm on the `/shorts/:id` or `/users/shorts/:id` page: 
+    * I can update the content of the short
+       * So I can clarify or edit spelling mistakes
+## Deleting Shorts
+* As a logged in user, I want to be able to edit my previously posted shorts.
+  * When I'm on the `/shorts/:id` or `/users/shorts/:id` page: 
+    * I can click delete to permanently remove a short
+       * So if I am not proud of short I can remove it
