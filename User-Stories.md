@@ -66,7 +66,7 @@
       * So I can tell fellow readers my opinion on the short
 ## Viewing Comments
 * As a logged in or logged out user, I want to be able to view a selection of recent comments
-  * When I'm on the `shorts/:id/comments` page: 
+  * When I'm on the `/shorts/:id/comments` page: 
     * I can view 5 most recently posted comments
       * So I can read and interact with the thoughts and viewpoints of other readers that have similar interests
 ## Updating Comments
