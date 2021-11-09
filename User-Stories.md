@@ -58,3 +58,24 @@
   * When I'm on the `/shorts/:id` or `/users/shorts/:id` page: 
     * I can click delete to permanently remove a short
        * So if I am not proud of short I can remove it
+# Comments
+## Creating Comments
+* As a logged in user I want to be able to post new comments.
+  * When I am on the `/comments/post` page:
+    * I can write and post a new comment
+      * So I can tell fellow readers my opinion on the short
+## Viewing Comments
+* As a logged in or logged out user, I want to be able to view a selection of recent comments
+  * When I'm on the `shorts/:id/comments` page: 
+    * I can view 5 most recently posted comments
+      * So I can read and interact with the thoughts and viewpoints of other readers that have similar interests
+## Updating Comments
+* As a logged in user, I want to be able to edit my previously posted comments.
+  * When I'm on the `/comments/:id` or `/users/comments/:id` page: 
+    * I can update the content of the comments
+       * So I can clarify or edit spelling mistakes
+## Deleting Comments
+* As a logged in user, I want to be able to edit my previously posted comments.
+  * When I'm on the `/comments/:id` or `/users/comments/:id` page: 
+    * I can click delete to permanently remove a comment
+       * So if I am not proud of comment I can remove it
