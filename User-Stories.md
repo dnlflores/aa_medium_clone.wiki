@@ -68,7 +68,7 @@
 * As a logged in or logged out user, I want to be able to view a selection of recent comments
   * When I'm on the `/shorts/:id/comments` page: 
     * I can view 5 most recently posted comments
-      * So I can read and interact with the thoughts and viewpoints of other readers that have similar interests
+      * So I can read and interact with the thoughts and viewpoints of other readers that have similar/different opinions
 ## Updating Comments
 * As a logged in user, I want to be able to edit my previously posted comments.
   * When I'm on the `/comments/:id` or `/users/comments/:id` page: 
