@@ -79,3 +79,24 @@
   * When I'm on the `/comments/:id` or `/users/comments/:id` page: 
     * I can click delete to permanently remove a comment
        * So if I am not proud of comment I can remove it
+# Likes
+## Creating Likes
+* As a logged in user, I want to be able to like shorts
+  * When I'm on the `/shorts/:id` page: 
+    * I can like shorts
+      * So I can let others know that I am interested in the short
+## Viewing Likes
+* As a logged in or logged out user, I want to be able to view the amount of likes on a short
+  * When I'm on the `/shorts/:id` or `/shorts` page: 
+    * I can view the numeric integer amount of likes that are on a specific short
+      * So I can determine if I want to read the short
+* As a logged in user, I want to see who is liking shorts
+  * When I'm on the `/shorts/:id` or `/shorts` page: 
+    * I can see who exactly liked that short
+      * So it is clearer to me if the likes are relevant to people who have similar interests as me
+## Deleting Likes
+* As a logged in user, I want to be able to remove likes I have made on a short
+  * When I'm on the `/shorts/:id` or `/shorts` page: 
+    * I can remove a like if I already had one on the short
+      * So if I change my mind about a short I can remove the like
+# Follows and Feed
