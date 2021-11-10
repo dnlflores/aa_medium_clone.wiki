@@ -50,7 +50,7 @@
       * So I can see other readers thoughts and opinions and be able to share my own thoughts and opinions on shorts
 ## Updating Shorts
 * As a logged in user, I want to be able to edit my previously posted shorts.
-  * When I'm on the `/shorts/:id` or `/users/shorts/:id` page: 
+  * When I'm on the `/shorts/:id` or `/users/:id` page: 
     * I can update the content of the short
        * So I can clarify or edit spelling mistakes
 ## Deleting Shorts
@@ -76,7 +76,7 @@
        * So I can clarify or edit spelling mistakes
 ## Deleting Comments
 * As a logged in user, I want to be able to edit my previously posted comments.
-  * When I'm on the `/comments/:id` or `/users/comments/:id` page: 
+  * When I'm on the `/comments/:id` or `/users/:id` page: 
     * I can click delete to permanently remove a comment
        * So if I am not proud of comment I can remove it
 # Likes
