@@ -55,7 +55,7 @@
        * So I can clarify or edit spelling mistakes
 ## Deleting Shorts
 * As a logged in user, I want to be able to edit my previously posted shorts.
-  * When I'm on the `/shorts/:id` or `/users/shorts/:id` page: 
+  * When I'm on the `/shorts/:id` or `/users/:id` page: 
     * I can click delete to permanently remove a short
        * So if I am not proud of short I can remove it
 # Comments
@@ -71,7 +71,7 @@
       * So I can read and interact with the thoughts and viewpoints of other readers that have similar/different opinions
 ## Updating Comments
 * As a logged in user, I want to be able to edit my previously posted comments.
-  * When I'm on the `/comments/:id` or `/users/comments/:id` page: 
+  * When I'm on the `/comments/:id` or `/users/:id` page: 
     * I can update the content of the comments
        * So I can clarify or edit spelling mistakes
 ## Deleting Comments
