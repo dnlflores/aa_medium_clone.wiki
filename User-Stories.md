@@ -100,3 +100,25 @@
     * I can remove a like if I already had one on the short
       * So if I change my mind about a short I can remove the like
 # Follows and Feed
+## Creating a follow
+* As a logged in user, I want to be able to follow other users
+  * When I'm on the `users/:id` page:
+    * I can follow the specific user
+      * So I can see related shorts that user has interests in or has created
+## Viewing follows
+* As a logged in user, I want to be able to see who I am following and who others are following
+  * When I'm on the `users/:id` page: 
+    * I can view the users following that user
+      * So that I may also follow those users if they have similar interests
+    * I can view my followers
+      * So I can see who is supporting me and how popular my page is
+## Viewing Feeds
+* As a logged in user, I want to be able to see shorts based off of the users that I am following
+  * When I am on the `/home` page: 
+    * I can view 15 of the most relevant posts to me
+      * So I can quickly start reading new shorts that are of interest to me
+## Deleting follows 
+* As a logged in user, I want to be able to not follow a user that I had previously followed
+  * When I'm on the `users/:id` page: 
+    * I can unfollow the specific user
+      * So I will no longer see that users shorts if I am no longer interested in that user
