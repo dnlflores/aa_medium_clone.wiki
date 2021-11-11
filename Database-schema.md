@@ -1,5 +1,5 @@
 # Database schema
-![](file:///Users/chrisramos/Desktop/Screen%20Shot%202021-11-11%20at%202.21.28%20PM.png)
+
 ## `users`
 | column name | data type | details |
 |-------------|-----------|---------|
