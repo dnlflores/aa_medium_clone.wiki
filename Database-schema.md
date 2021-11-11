@@ -44,7 +44,7 @@
 | updatedAt | timestamp | not null |
 * `userId` references `users` table
 * `shortId` references `shorts` table
-* Unique indexed on `[userId, shortsId]`
+* Unique indexed on `[userId, shortId]`
 
 ## `follows`
 | column name | data type | details |
