@@ -7,7 +7,7 @@
 | email | varchar | not null, indexed, unique |
 | hashedPassword | varchar ||
 | createdAt | timestamp | not null |
-|updatedAt| timestamp |not null |
+| updatedAt | timestamp |not null |
 
 ## `shorts`
 | column name | data type | details |
@@ -17,6 +17,7 @@
 | userId | varchar | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp |not null |
+* `userId` references `users` table.
 
 ## `comments`
 | column name | data type | details |
@@ -27,6 +28,8 @@
 | shortID | integer | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
+* `userId` references `users` table.
+* `shortId` references `shorts` table.
 
 ## `likes`
 | column name | data type | details |
@@ -36,6 +39,7 @@
 | shortID | integer | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
+* `userId` references `users` table.
 
 ## `follows`
 | column name | data type | details |
