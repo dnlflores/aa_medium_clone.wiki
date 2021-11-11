@@ -55,4 +55,4 @@
 * `followerId` references `users` table
 * `followedId` references `users` table
 
-![database schema picture](https://github.com/dnlflores/aa_medium_clone/blob/main/Screen%20Shot%202021-11-11%20at%202.21.28%20PM.png#)
+![database schema picture](https://github.com/dnlflores/aa_medium_clone/blob/main/resources/Screen%20Shot%202021-11-11%20at%202.21.28%20PM.png#)
