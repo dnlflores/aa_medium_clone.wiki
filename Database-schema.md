@@ -1,4 +1,5 @@
 # Database schema
+![](file:///Users/chrisramos/Desktop/Screen%20Shot%202021-11-11%20at%202.21.28%20PM.png)
 ## `users`
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -14,8 +15,9 @@
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
+| title | varchar | not null |
 | content | text | not null |
-| userId | varchar | not null, foreign key |
+| userId | integer | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp |not null |
 * `userId` references `users` table
@@ -26,7 +28,7 @@
 | id | integer | not null, primary key |
 | content | text | not null |
 | userId | integer | not null, foreign key |
-| shortID | integer | not null, foreign key |
+| shortId | integer | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * `userId` references `users` table
@@ -37,7 +39,7 @@
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
 | userId | integer | not null, indexed, foreign key |
-| shortID | integer | not null, indexed, foreign key |
+| shortId | integer | not null, indexed, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * `userId` references `users` table
