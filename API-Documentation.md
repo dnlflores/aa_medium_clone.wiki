@@ -9,7 +9,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Comments
 
-* A logged in user can delete a comment they created without causing the page to refresh or redirect
+* A logged in user can create, update, or delete a comment they created without causing the page to refresh or redirect
 
    * `POST /comments/:id`
    * `PUT/PATCH /comments/:id`
