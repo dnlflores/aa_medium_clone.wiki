@@ -55,4 +55,4 @@
 * `followerId` references `users` table
 * `followedId` references `users` table
 
-![database schema picture](https://files.slack.com/files-pri/T03GU501J-F02MSCZAXLY/screen_shot_2021-11-11_at_2.21.28_pm.png#)
+![database schema picture](https://github.com/dnlflores/aa_medium_clone/blob/main/Screen%20Shot%202021-11-11%20at%202.21.28%20PM.png#)
