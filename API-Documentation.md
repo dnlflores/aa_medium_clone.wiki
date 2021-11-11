@@ -5,26 +5,26 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user can delete a short they created without causing the page to refresh or redirect
 
-   * `DELETE /shorts/:id`
+   * `DELETE /api/shorts/:id`
 
 ## Comments
 
 * A logged in user can create, update, or delete a comment they created without causing the page to refresh or redirect
 
-   * `POST /comments/:id`
-   * `PUT/PATCH /comments/:id`
-   * `DELETE /comments/:id`
+   * `POST /api/comments/:id`
+   * `PUT/PATCH /api/comments/:id`
+   * `DELETE /api/comments/:id`
 
 ## Likes
 
 * A logged in user can Like or Unlike a short with visible confirmation without causing a refresh/redirect.
 
-   * `POST /shorts/:id`
-   * `DELETE /shorts/:id`
+   * `POST /api/shorts/:id`
+   * `DELETE /api/shorts/:id`
 
 ## Follows
 
 * A logged in user can Follow or Un-follow a user with visible confirmation without causing a refresh/redirect.
 
-   * `POST /users/:id`
-   * `DELETE /users/:id`
+   * `POST /api/users/:id`
+   * `DELETE /api/users/:id`
