@@ -5,9 +5,10 @@
 | id | integer | not null, primary key |
 | username | varchar | not null |
 | email | varchar | not null, indexed, unique |
-| hashedPassword | varchar ||
+| hashedPassword | varchar | |
 | createdAt | timestamp | not null |
-| updatedAt | timestamp |not null |
+| updatedAt | timestamp | not null |
+* index on `email, unique:true`
 
 ## `shorts`
 | column name | data type | details |
@@ -17,7 +18,7 @@
 | userId | varchar | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp |not null |
-* `userId` references `users` table.
+* `userId` references `users` table
 
 ## `comments`
 | column name | data type | details |
@@ -28,18 +29,20 @@
 | shortID | integer | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
-* `userId` references `users` table.
-* `shortId` references `shorts` table.
+* `userId` references `users` table
+* `shortId` references `shorts` table
 
 ## `likes`
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
-| userId | integer | not null, foreign key |
-| shortID | integer | not null, foreign key |
+| userId | integer | not null, indexed, foreign key |
+| shortID | integer | not null, indexed, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
-* `userId` references `users` table.
+* `userId` references `users` table
+* `shortId` references `shorts` table
+* Unique indexed on  `[userId, shortsId]`
 
 ## `follows`
 | column name | data type | details |
