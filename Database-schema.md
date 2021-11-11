@@ -1,6 +1,4 @@
-# Database schema
-
-## `users`
+# `users`
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
@@ -11,7 +9,7 @@
 | updatedAt | timestamp | not null |
 * index on `email, unique:true`
 
-## `shorts`
+# `shorts`
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
@@ -22,7 +20,7 @@
 | updatedAt | timestamp |not null |
 * `userId` references `users` table
 
-## `comments`
+# `comments`
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
@@ -34,7 +32,7 @@
 * `userId` references `users` table
 * `shortId` references `shorts` table
 
-## `likes`
+# `likes`
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
@@ -46,7 +44,7 @@
 * `shortId` references `shorts` table
 * Unique indexed on `[userId, shortId]`
 
-## `follows`
+# `follows`
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
