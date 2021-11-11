@@ -14,7 +14,7 @@
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
 | content | text | not null |
-| userId | varchar | not null, indexed, unique |
+| userId | varchar | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp |not null |
 
@@ -24,6 +24,24 @@
 | id | integer | not null, primary key |
 | content | text | not null |
 | userId | integer | not null, foreign key |
-| shortID | integer | | not null, foreign key |
+| shortID | integer | not null, foreign key |
 | createdAt | timestamp | not null |
-| updatedAt | timestamp |not null |
+| updatedAt | timestamp | not null |
+
+## `likes`
+| column name | data type | details |
+|-------------|-----------|---------|
+| id | integer | not null, primary key |
+| userId | integer | not null, foreign key |
+| shortID | integer | not null, foreign key |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+
+## `follows`
+| column name | data type | details |
+|-------------|-----------|---------|
+| id | integer | not null, primary key |
+| followerId | integer | not null, foreign key |
+| followedId | integer | not null, foreign key |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
