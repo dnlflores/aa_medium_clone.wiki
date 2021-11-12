@@ -63,4 +63,4 @@ This displays a shorts page with the shorts contents and the comments and likes
 ### Create comments page
 
 This page allows a signed in user to create a new comment. There is a submit and cancel button.
-*`POST /shorts/:id/comments`
+* `POST /shorts/:id/comments`
