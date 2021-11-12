@@ -7,12 +7,12 @@ Navbar has the following links/buttons, and appears on every page. This page dis
 
 * `GET /`
 * `POST /shorts`
-* `DELETE /shorts/:id`
-* `POST /shorts/:id/comments`
-* `PUT /comments/:id`
-* `DELETE /comments/:id`
-* `POST /shorts/:id/likes`
-* `DELETE /likes/:id`
+* `DELETE /api/shorts/:id`
+* `POST /api/shorts/:id/comments`
+* `PUT /api/comments/:id`
+* `DELETE /api/comments/:id`
+* `POST /api/shorts/:id/likes`
+* `DELETE /api/likes/:id`
 
 ## `/login`
 
@@ -35,8 +35,8 @@ This page displays a signup form
 ### Profile page
 
 This page displays a users profile page and allows other users to follow them if they are logged in.
-* `POST /users/:id/follows`
-* `DELETE /follows/:id`
+* `POST /api/users/:id/follows`
+* `DELETE /api/follows/:id`
 
 ## `/shorts`
 
@@ -51,16 +51,16 @@ This page allows a signed in user to create a new short. There is a submit and c
 ### Short page
 
 This displays a shorts page with the shorts contents and the comments and likes
-* `DELETE /shorts/:id`
-* `POST /shorts/:id/comments`
-* `PUT /comments/:id`
-* `DELETE /comments/:id`
-* `POST /shorts/:id/likes`
-* `DELETE /likes/:id`
+* `DELETE /api/shorts/:id`
+* `POST /api/shorts/:id/comments`
+* `PUT /api/comments/:id`
+* `DELETE /api/comments/:id`
+* `POST /api/shorts/:id/likes`
+* `DELETE /api/likes/:id`
 
 ## `shorts/:id/comments`
 
 ### Create comments page
 
 This page allows a signed in user to create a new comment. There is a submit and cancel button.
-* `POST /shorts/:id/comments`
+* `POST /api/shorts/:id/comments`
