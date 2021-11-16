@@ -117,7 +117,7 @@
   * When I am on the `/home` page: 
     * I can view 15 of the most relevant posts to me
       * So I can quickly start reading new shorts that are of interest to me
-## Deleting follows 
+## Deleting Follows 
 * As a logged in user, I want to be able to not follow a user that I had previously followed
   * When I'm on the `users/:id` page: 
     * I can unfollow the specific user
