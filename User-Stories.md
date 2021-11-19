@@ -20,7 +20,7 @@
         password).
          * So that I can try again without needing to refill forms I entered valid data into.
 ## Demo User
-* As an unregistered/unauthorized user, I would like an easy to find and clear button on the `/users/login` page to allow me to 
+* As an unregistered/unauthorized user, I would like an easy-to-find and clear button on the `/users/login` page to allow me to 
   visit the site as a guest without manually signing up or logging in.
    * When I'm on either the `/users/register` or `/users/login` pages:
       * I can click on a Demo User button to log me in and allow me access as a normal user.
