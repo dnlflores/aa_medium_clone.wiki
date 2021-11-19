@@ -11,7 +11,7 @@
        * So that I can try again without needing to refill forms I entered valid data into.
 ## Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-   * When I'm on the `/login` page:
+   * When I'm on the `/users/login` page:
       * I would like to be able to enter my email and password on a clearly laid out form.
       * I would like the website to log me in upon successful completion of the log-in form.
         * So that I can seamlessly access the site's functionality
